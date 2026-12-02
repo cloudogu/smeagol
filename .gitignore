@@ -116,3 +116,6 @@ yarn-error.log*
 
 .env
 .bin/
+
+# Trivy DB cache of the CI scan
+.trivy/

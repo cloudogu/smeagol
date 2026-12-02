@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v1.8.2-3] - 2026-12-02
+### Changed
+- [#267] Bump eclipse-temurin to v25.0.5.1_2
+- [#267] Bump Spring Boot to v4.2.0
+- [#267] Bump Node.js to v22.23.5
+- [#267] Bump Maven wrapper and pom.xml dependencies
+- [#267] Bump frontend dependencies
+
 ## [v1.8.2-2] - 2026-11-19
 ### Changed
 - [#265] Update java base image to v25.0.5-4
