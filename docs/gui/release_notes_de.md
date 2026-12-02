@@ -5,6 +5,8 @@ Im Folgenden finden Sie die Release Notes für Smeagol.
 Technische Details zu einem Release finden Sie im zugehörigen [Changelog](https://classic-docs.cloudogu.com/de/docs/dogus/smeagol/CHANGELOG/).
 
 ## [Unreleased]
+
+## [v1.8.2-3] - 2026-12-02
 ### Changed
 Wir haben nur technische Änderungen vorgenommen. Näheres finden Sie in den Changelogs.
 
