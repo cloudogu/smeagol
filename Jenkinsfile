@@ -1,5 +1,5 @@
 #!groovy
-@Library(['github.com/cloudogu/ces-build-lib@4.2.0', 'github.com/cloudogu/dogu-build-lib@v3.2.0'])
+@Library(['github.com/cloudogu/ces-build-lib@6.2.0', 'github.com/cloudogu/dogu-build-lib@v5.0.0'])
 import com.cloudogu.ces.cesbuildlib.*
 import com.cloudogu.ces.dogubuildlib.*
 
@@ -21,7 +21,7 @@ parallel(
     node() { // No specific label
       timestamps {
 
-        def mvnDockerName = '3.9.16-eclipse-temurin-25'
+        def mvnDockerName = '3.10.2-eclipse-temurin-25'
         Maven mvn = new MavenInDocker(this, mvnDockerName)
 
         stage('Checkout') {
