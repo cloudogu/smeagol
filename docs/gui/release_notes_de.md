@@ -2,7 +2,7 @@
 
 Im Folgenden finden Sie die Release Notes für Smeagol. 
 
-Technische Details zu einem Release finden Sie im zugehörigen [Changelog](https://docs.cloudogu.com/de/docs/dogus/smeagol/CHANGELOG/).
+Technische Details zu einem Release finden Sie im zugehörigen [Changelog](https://classic-docs.cloudogu.com/de/docs/dogus/smeagol/CHANGELOG/).
 
 ## [Unreleased]
 ### Changed
