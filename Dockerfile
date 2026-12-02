@@ -3,7 +3,7 @@ FROM eclipse-temurin:25.0.5.1_2-jdk AS builder
 ENV SMEAGOL_DIR=/usr/src/smeagol
 COPY mvnw pom.xml package.json yarn.lock .prettierrc ${SMEAGOL_DIR}/
 COPY .mvn ${SMEAGOL_DIR}/.mvn
-RUN apt-get update && apt install -y git
+RUN apt-get update && apt install -y git unzip
 RUN git config --global url."https://github.com/".insteadOf git://github.com/
 # We resolve dependencies before copying src so we profit from dockers caching behavior
 RUN set -x \
